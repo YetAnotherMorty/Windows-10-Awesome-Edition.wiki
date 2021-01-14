@@ -1,19 +1,24 @@
 # RTFM Free Zone!
-Aren't confident with your current skills? No problem here! I'm not going to tell to "read the fucking manual" or anything, but what I am going to do is show you how to get this process done step-by-step, that way you're not lost and you end up with a more k
+Aren't confident with your current skills? No problem here! I'm not going to tell to "read the fucking manual" or anything, but what I am going to do is show you how to get this process done step-by-step, that way you're not lost and you end up with a more secure version of Windows. Now, I will admit that this article is rather long, but for the sake transparency, it goes step-by-step and expalins everything that you'll need to know to cleanse your Windows 10 ISO from the eyes of Microsoft.
 
-## Table of Contents
+### Table of Contents
+1. [Obtaining a Windows 10 ISO](https://github.com/TheArchyvist/Windows-10-Awesome-Edition/wiki/For-Normies-Instructions#obtaining-a-copy-of-windows-10)
+2. Major Geeks Tool Kit Download
+3. Using the MSGM ToolKit
+4. Another Process
 
 
-
-## Obtaining a Copy of Windows 10
+## Obtaining a Windows 10 ISO
 Make sure that you don't end up downloading some pirated version of Windows from some sketch website. If you do, tread at your own risk. I suggest that you get it a copy from Microsoft itself using their [**Windows Media Creation Tool**](https://www.microsoft.com/en-us/software-download/windows10). Mind you, if you were to use the Media Creation Tool as of January 13th, 2021, you'll be using the 20H2 version.
 
 ### Step 1. Downloading the Windows Media Creation Tool
 Download the [**Windows Media Creation Tool**](https://www.microsoft.com/en-us/software-download/windows10) from Microsoft, and place it on your Desktop, or anywhere that you can easily find it. I put my in a folder I made on my Desktop called "Windows 10 Awesome Edition!"
+
 ![](https://github.com/TheArchyvist/Windows-10-Awesome-Edition/blob/main/Assests/1.1.%20Download%20Windows%20Media%20Creation%20Tool.PNG)
 
 ### Step 2. Accept the Terms and Services.
 Once, the Media Creation Tool has been downloaded, run it as you normally would, accepting the T. O. S. as you do.
+
 ![](https://github.com/TheArchyvist/Windows-10-Awesome-Edition/blob/main/Assests/1.2.%20Accept%20the%20TOS.PNG)
 
 ### Step 3. Select "Create Installation Media"
