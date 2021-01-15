@@ -40,50 +40,47 @@ Unfortunately, it is not recommended to remove components like the **HTML Engine
 * Printing Premium Tools Collection
 
 ### Windows Apps
-Microsoft.549981C3F5F10
-Microsoft.BingWeather
-Microsoft.DesktopAppInstaller
-Microsoft.GetHelp
-Microsoft.Getstarted
-Microsoft.HEIFImageExtension
-Microsoft.Microsoft3DView
-Microsoft.MicrosoftEdge.Stable
-Microsoft.MicrosoftOfficeHub
-Microsoft.MicrosoftSolitaireCollection
-Microsoft.MicrosoftStickyNotes
-Microsoft.MicrosoftReality.Portal
-Microsoft.MSPaint
-Microsoft.Office.OneNote
-Microsoft.People
-Microsoft.ScreenSketch
-Microsoft.SkypeApp
-Microsoft.StorePurchaseApp
-Microsoft.VCLibs.140.00
-Microsoft.VP9VideoExtensions
-Microsoft.Wallet
-Microsoft.WebMediaextensions
-Microsoft.WebpImageExtension
-Microsoft.Windows.Photos
-Microsoft.WindowsAlarms
-Microsoft.windowscommunicationsapps
-Microsoft.WindowsFeedbackHub
-Microsoft.WindowsMaps
-Microsoft.WidnowsSoundRecorder
-Microsoft.WindowsStore
-Microsoft.Xbox.TCUI
-Microsoft.XBoxApp
-Microsoft.XboxGameOverlay
-Microsoft.XboxGamingOverlay
-Microsoft.XboxIndentityProvider
-Microsoft.XboxSpeechToTextOverlay
-Microsoft.YouPhone
-Microsoft.ZuneMusic
-Microsoft.ZuneVideo
+* Microsoft.549981C3F5F10
+* Microsoft.BingWeather
+* Microsoft.DesktopAppInstaller
+* Microsoft.GetHelp
+* Microsoft.Getstarted
+* Microsoft.HEIFImageExtension
+* Microsoft.Microsoft3DView
+* Microsoft.MicrosoftEdge.Stable
+* Microsoft.MicrosoftOfficeHub
+* Microsoft.MicrosoftSolitaireCollection
+* Microsoft.MicrosoftStickyNotes
+* Microsoft.MicrosoftReality.Portal
+* Microsoft.MSPaint
+* Microsoft.Office.OneNote
+* Microsoft.People
+* Microsoft.ScreenSketch
+* Microsoft.SkypeApp
+* Microsoft.StorePurchaseApp
+* Microsoft.VCLibs.140.00
+* Microsoft.VP9VideoExtensions
+* Microsoft.Wallet
+* Microsoft.WebMediaextensions
+* Microsoft.WebpImageExtension
+* Microsoft.Windows.Photos
+* Microsoft.WindowsAlarms
+* Microsoft.windowscommunicationsapps
+* Microsoft.WindowsFeedbackHub
+* Microsoft.WindowsMaps
+* Microsoft.WidnowsSoundRecorder
+* Microsoft.WindowsStore
+* Microsoft.Xbox.TCUI
+* Microsoft.XBoxApp
+* Microsoft.XboxGameOverlay
+* Microsoft.XboxGamingOverlay
+* Microsoft.XboxIndentityProvider
+* Microsoft.XboxSpeechToTextOverlay
+* Microsoft.YouPhone
+* Microsoft.ZuneMusic
+* Microsoft.ZuneVideo
 
-
-
-
-###
+### Unknown
 
 ###
 
