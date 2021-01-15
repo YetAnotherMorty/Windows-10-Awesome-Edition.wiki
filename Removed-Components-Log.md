@@ -5,6 +5,8 @@ These are the components that I removed.
 
 **Flavor of Windows: Pro**
 
+Unfortunately, it is not recommended to remove components like the **HTML Engine**, **Microsoft Edge**, or **Windows Cortana** at this moment, because  of how heavily integrated they are with Windows 10, so we are going to basically use a script post-install to get us to the most minimal setup as possible.
+
 ### Accessories
 * Themes: Aero Theme
 * Themes: Ease of Access Themes
@@ -33,11 +35,29 @@ These are the components that I removed.
 
 ### Print
 * Microsoft XPS Document Writer
-Print and Document Services
-Printing LocalPrinting Home
-Printing Premium Tools Collection
+* Print and Document Services
+* Printing LocalPrinting Home
+* Printing Premium Tools Collection
 
-###
+### Windows Apps
+Microsoft.549981C3F5F10
+Microsoft.BingWeather
+Microsoft.DesktopAppInstaller
+Microsoft.GetHelp
+Microsoft.Getstarted
+Microsoft.HEIFImageExtension
+Microsoft.Microsoft3DView
+Microsoft.MicrosoftEdge.Stable
+Microsoft.MicrosoftOfficeHub
+Microsoft.MicrosoftSolitaireCollection
+Microsoft.
+Microsoft.
+Microsoft.
+Microsoft.
+Microsoft.
+Microsoft.
+Microsoft.
+Microsoft.
 
 ###
 
