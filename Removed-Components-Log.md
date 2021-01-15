@@ -81,6 +81,30 @@ Unfortunately, it is not recommended to remove components like the **HTML Engine
 * Microsoft.ZuneVideo
 
 ### Unknown
+Group Policy Client Extensions
+Group Policy Client Tools
+HyperV-Compute-Host-Containers-merged-Package
+HyperV-Compute-Host-Containers-Package
+HyperV-Compute-Host-merged-Package
+HyperV-Compute-Host-Package
+HyperV-Compute-Host-VirtualMachines-merged-Package
+HyperV-Compute-Host-VirtualMachines-Package
+HyperV-Compute-Storage-merged-Package
+HyperV-Compute-Storage-Package
+HyperV-Compute-
+HyperV-Compute-
+HyperV-Compute-
+HyperV-Compute-
+HyperV
+HyperV
+HyperV
+HyperV
+HyperV
+HyperV
+HyperV
+HyperV
+HyperV
+
 
 ###
 
