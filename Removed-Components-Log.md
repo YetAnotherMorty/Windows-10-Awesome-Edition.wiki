@@ -81,38 +81,77 @@ Unfortunately, it is not recommended to remove components like the **HTML Engine
 * Microsoft.ZuneVideo
 
 ### Unknown
-Group Policy Client Extensions
-Group Policy Client Tools
-HyperV-Compute-Host-Containers-merged-Package
-HyperV-Compute-Host-Containers-Package
-HyperV-Compute-Host-merged-Package
-HyperV-Compute-Host-Package
-HyperV-Compute-Host-VirtualMachines-merged-Package
-HyperV-Compute-Host-VirtualMachines-Package
-HyperV-Compute-Storage-merged-Package
-HyperV-Compute-Storage-Package
-HyperV-Compute-System-VirutalMachine-merged-Package
-HyperV-Compute-System-VirtualMachine-Package
-HyperV-Compute-System-VmDirect-merged-Package
-HyperV-Compute-System-VmDirect-Package
-HyperV-DynamicMemory-VirutalDevice-Package
-HyperV-Feature-ApplicationGaurd-Package
-HyperV-Feature-Containers-Package
-HyperV-Feature-VirtualMachinePlatform-Package
-HyperV-Guest-KernelInt-merged-Package
-HyperV-Guest-KernelInt-Package
-HyperV-Guest-KMCL-Package
-HyperV-Host-Compute-Interop-Package
-HyperV-
-HyperV-
-HyperV-
-HyperV-
-HyperV-
-HyperV-
-HyperV-
-HyperV-
-HyperV-
-HyperV-
+* Group Policy Client Extensions
+* Group Policy Client Tools
+* HyperV-Compute-Host-Containers-merged-Package
+* HyperV-Compute-Host-Containers-Package
+* HyperV-Compute-Host-merged-Package
+* HyperV-Compute-Host-Package
+* HyperV-Compute-Host-VirtualMachines-merged-Package
+* HyperV-Compute-Host-VirtualMachines-Package
+* HyperV-Compute-Storage-merged-Package
+* HyperV-Compute-Storage-Package
+* HyperV-Compute-System-VirutalMachine-merged-Package
+* HyperV-Compute-System-VirtualMachine-Package
+* HyperV-Compute-System-VmDirect-merged-Package
+* HyperV-Compute-System-VmDirect-Package
+* HyperV-DynamicMemory-VirutalDevice-Package
+* HyperV-Feature-ApplicationGaurd-Package
+* HyperV-Feature-Containers-Package
+* HyperV-Feature-VirtualMachinePlatform-Package
+* HyperV-Guest-KernelInt-merged-Package
+* HyperV-Guest-KernelInt-Package
+* HyperV-Guest-KMCL-Package
+* HyperV-Host-Compute-Interop-Package
+* HyperV-Host-Computer-PowerShell-Module-merged-Package
+* HyperV-Host-Computer-PowerShell-Module-Package
+* HyperV-Host-Devices-EmualtedChipset-merged-Pacakage
+* HyperV-Host-Devices-EmualtedChipset-Pacakage
+* HyperV-HvSocket-Package
+* HyperV-Hypervisor-Package
+* HyperV-Hypervisor-Platform-merged-Package
+* HyperV-Hypervisor-Platform-Package
+* HyperV-IntergrationComponents-VirutalDevice-Core-Package
+* HyperV-IntegrationComponents-VirutalDevice-Server-Package
+* HyperV-IsolatedVm-Package
+* HyperV-IsolatedVM-SVC-Package
+* HyperV-KernalInt-VirutalDevice-merged-Package
+* HyperV-KernalInt-VirutalDevice-Package
+* HyperV-KernalInt-VSP-merged-Package
+* HyperV-KernalInt-VSP-Package
+* HyperV-KMCL-Host-Package
+* HyperV-Networking-Containers-merged-Package
+* HyperV-Networking-Containers-Package
+* HyperV-Networking-merged-Package
+* HyperV-Networking-Package
+* HyperV-Networking-VirtualDevice-Emulated-Package
+* HyperV-Networking-VirtualDevice-Synthetic-merged-Package
+* HyperV-Networking-VirtualDevice-Synthetic-Package
+* HyperV-Primitive-VirutalMachine-Package
+* HyperV-RDP4VS-merged-Package
+* HyperV-RDP4VS-Package
+* HyperV-Storage-QoS-Package
+* HyperV-Storage-VirtualDevice-FibreChannel-merged-Package
+* HyperV-Storage-VirtualDevice-FibreChannel-Package
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+* HyperV-
+
 
 
 ###
