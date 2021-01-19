@@ -7,11 +7,6 @@ These are the components that I removed.
 
 Unfortunately, it is not recommended to remove components like the **HTML Engine**, **Microsoft Edge**, or **Windows Cortana** at this moment, because  of how heavily integrated they are with Windows 10, so we are going to basically use a script post-install to get us to the most minimal setup as possible.
 
-### Accessories
-* Themes: Aero Theme
-* Themes: Ease of Access Themes
-* Themes: Non-Aero Themes
-
 ### Networking
 * Active Directory Application Mode
 * BranchCache
